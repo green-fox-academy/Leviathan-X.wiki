@@ -1,5 +1,5 @@
-### Welcome to the Leviathan-X wiki!
 <br />
+### Welcome to the Leviathan-X wiki!
 
 | Check out some of my cool stuff:  |   |
 |------------|----|
