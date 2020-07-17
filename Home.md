@@ -1,1 +1,1 @@
-Welcome to the Leviathan-X wiki!
+Ain't nothing here but us chickens!
