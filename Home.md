@@ -1,1 +1,1 @@
-Ain't nothing here but us chickens!
+Nothing here but us chickens!
